@@ -1,0 +1,6 @@
+# Cozy Hook Studio is a GitHub Pages project site. This file publishes at
+# /cozy-hook-studio/robots.txt and is not the host-level robots.txt search engines check.
+# It documents intent only; the sitemap is submitted directly in Search Console.
+User-agent: *
+Allow: /
+Sitemap: https://zeeshanwazirkhan.github.io/cozy-hook-studio/sitemap.xml
